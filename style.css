@@ -1,0 +1,187 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+
+/* fazeno a parte e cima   */
+.cabecario {width: 100%;  /*  largura   */
+height: 15vh;  /*     altura     */
+background-color: black;  
+display: grid; /*  vai fazer uma tabela        */
+grid-template-columns: repeat(3, 1fr); /*    fazer com que ele faça 3 colunas com 1 fraçao cada      */
+align-items: center; /* alinhar verticalmenta  " em pé" */
+justify-items: center;}  /* alinhar horizontalmente */
+
+.verde {width: 100%;
+height: 40px;
+background-color: greenyellow;
+grid-column: 1 / 4; /* fazer com que o elemneto verde va da coluna 1 ate a 4   */
+display: flex;
+gap: 30px;
+justify-content: center;
+align-items: center;} 
+
+.verde> a{
+    text-align: center;
+    color: black;
+   text-decoration: none;
+   font-family: "Irish Grover", system-ui;
+   font-size: 2rem;
+
+}
+
+.cabecario>svg {width: 30px;  /*     svg é o icone      */
+fill: white;
+margin: 0 auto;}
+
+.cabecario>img {
+     width: 100px;
+}
+
+.cabecario>input {width: 70%; /*  input = caixa e texto        */
+height: 50px;
+border-radius: 10px;} /*    pra arredondar o elemento      */
+
+
+
+/*    parte do cabecario acabou   */
+/*    agora vou add a primeira img em baixo do cabeario  */
+ .primeira_img> img{
+    width: 100%;
+    height: 40vh;
+    object-fit: cover; } /*  serve para não deformar a img    */
+.primeira_img{padding: 25px 150px;} /* padding é iual um preenchimento,serv para empurrar o elemento da borda  */
+
+.frase{
+    text-align: center; /*     deixar a escrita no centro    */
+    font-size: 5rem; /*     mudar o tamanho da letra, tem que ter o "rem"    */
+    font-family: "Irish Grover", system-ui;  /*     ir no gogle fonts e pegar a fonte, colar ela dentro do hed   */
+    font-weight: 400; /*     negrito    */
+    font-style: normal; 
+}
+
+.gradeProdutos {display: grid; /* fazer uma grade   */
+justify-content: space-around; /*  vai fazer um espaçamento entre as colunas , organizar */
+margin-top: 100px; /*   */
+row-gap: 100px; /*  espaço entre as linhas */
+grid-template-columns: repeat(4, 300px);} /*  vai fazer 4 colunas com 300px cada  */
+
+.gradeProdutos>div {background-color: aliceblue;
+display: flex; /* cada elemento dentro do grid  */
+justify-content: center; /* deixar tudo que esta na div no centro  */
+flex-direction: column; /* mudar a direção do flex, por padrao fica um elemento do lado do outro, com o collun ele fica um embaixo o outro  */
+gap: 10px; /* espaçamento  */
+padding: 20px;} 
+
+/*  parte do rodape */
+
+.rodape {display: grid;
+grid-template-columns: 1fr 2fr 1fr;
+height: 30vh;
+background-color: #571818;
+margin-top: 50px;
+padding: 100px;
+color: white;
+font-family: "Irish Grover", system-ui;}
+
+.rodape>article {border-right: 1px solid white;} 
+
+.rodape>article:nth-child(3) {border-right: none;}
+
+.rodape>article>h2 {margin-bottom: 100px;
+text-align: center;
+font-weight: 100;}
+
+.rodape>article>h3 {font-weight: 100;
+text-align: center;}
+
+
+/*  PAGINA 2 pesquisa */
+.barra{
+    width: 700px;
+    height: 70px;
+    border-radius: 10px;
+    display: block;
+    margin-top: 10px;
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/*  PAGINA 3 retro */
+ 
+.pag3>h1{
+
+    font-family: "Irish Grover", system-ui;
+    font-size: 5rem;
+}
+    
+
+/*  PAGINA 4 qsn */
+
+.pag4 {display: grid;
+grid-template-columns: 1fr 1fr;}
+
+.pag4> img{
+     
+     width: 800px;
+}
+
+
+.quem_somos_nos>h1{
+
+     margin-top: 25%;
+     margin-bottom: 7%;
+     font-size: 6rem;
+}
+
+.quem_somos_nos>p{
+    font-size: 1.5rem;
+}
+
+
+
+/*  PAGINA 5 vendidos */
+
+.vender{
+ text-align: center;
+ margin-top: 5%;
+ font-family: "Irish Grover", system-ui;
+ font-size: 5rem;
+}
+
+/*  PAGINA 6 ctt */
+.ctt {display: flex;
+flex-direction: column;
+width: 50%;
+align-items: center;
+font-size: 3rem;
+font-family: "Irish Grover", system-ui;}
+
+.ctt>img {width: 300px;}
+
+.ctt>input {font-size: 3rem;
+border: none;
+outline: none;
+border-bottom: 1px solid black;
+}
+
+.form {display: flex;
+align-items: center;
+flex-direction: column;
+height: 70vh;}
+
+.butao {padding: 15px 100px;
+font-size: 2rem;
+margin-top: 50px;
+background-color: greenyellow;}
+
+/*  PAGINA 7 caastro */
+.cadastro  {display: flex;
+    flex-direction: column;
+    width: 50%;
+    align-items: center;
+    font-size: 3rem;
+    font-family: "Irish Grover", system-ui;}
+
+    .cadastro> img {
+        width: 200px;
+    }
